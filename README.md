@@ -87,4 +87,4 @@ Lexora is delivered as a browser-based HTML application with browser storage, a 
 
 - تُحفظ بيانات التعلّم في المتصفح وعلى الجهاز نفسه، ولا تتم مزامنتها تلقائياً بين الهاتف والكمبيوتر.
 - لنشر التطبيق مجاناً، يمكن رفع محتويات المجلد إلى مستودع GitHub وتفعيل GitHub Pages من إعدادات المستودع.
-- بعد النشر عبر HTTPS، افتحي الرابط من متصفح الهاتف واختاري **Add to Home Screen** أو **Install app** إذا كان الخيار متاحاً.
+- بعد النشر عبر HTTPS، افتح الرابط من متصفح الهاتف واختار **Add to Home Screen** أو **Install app** إذا كان الخيار متاحاً.
